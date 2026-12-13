@@ -14,7 +14,7 @@
   <!-- Header -->
   <circle cx="36" cy="34" r="5" fill="#39d353"/>
   <text x="50" y="39" font-size="15" font-weight="600" fill="#f0f6fc">Private GitLab Engineering Activity</text>
-  <text x="732" y="39" text-anchor="end" font-size="11" class="mono" fill="#8b949e">team.dijitaladam.com · synced 2026-12-12</text>
+  <text x="732" y="39" text-anchor="end" font-size="11" class="mono" fill="#8b949e">team.dijitaladam.com · synced 2026-12-13</text>
 
   <!-- KPI Row -->
   <g transform="translate(32, 60)">
